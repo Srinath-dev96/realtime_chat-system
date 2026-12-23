@@ -1,0 +1,41 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Django
+backend/media/
+backend/staticfiles/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Security and local data
+*.pem
+*.key
+*.sqlite3
+*.log
+*.dump
+
+# Nested Python virtual environments
+**/venv/
+**/.venv/
+
+# Backup files
+*.backup
+*_backup.py
